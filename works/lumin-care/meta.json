@@ -1,0 +1,31 @@
+{
+  "assignment": "creative",
+  "level": "undergrad",
+  "type": "html",
+  "title": "Lumin Care｜让关心，先一步",
+  "members": [
+    {
+      "name": "苏可馨",
+      "role": "负责前端搭建、UI 设计与优化、后端服务器与 API、部署环境、前后端对接及功能测试"
+    },
+    {
+      "name": "郭致链",
+      "role": "负责界面交互搭建、网页调试完善、UI 优化、宣传视频制作及功能测试"
+    },
+    {
+      "name": "陈欣瑶",
+      "role": "负责用户需求分析、产品设计优化、UI 优化、PPT 制作、课堂汇报及功能测试"
+    }
+  ],
+  "repo": "https://github.com/kkxs77/lumin-care",
+  "date": "2026-12-24",
+  "summary": "为长辈与家人设计的 AI 健康陪伴助手，提供用药提醒、健康记录与主动关怀。",
+  "consent": true,
+  "thumbnail": "assets/cover.webp",
+  "links": [
+    {
+      "label": "在线体验",
+      "url": "https://lumin-care-web-fine-bobolink-d8gj3i04e0b43ce4c.webapps.tcloudbase.com/"
+    }
+  ]
+}
