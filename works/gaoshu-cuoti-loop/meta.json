@@ -1,0 +1,32 @@
+{
+  "assignment": "creative",
+  "title": "错题闭环",
+  "members": [
+    {
+      "name": "唐已瑄",
+      "role": "代码实现、数据脚本、汇报文档排版和网页制作主要由 AI 辅助完成；贡献主要体现在需求、规则、内容基准、验收判断和交付决策"
+    },
+    {
+      "name": "王子祎",
+      "role": "收集高数资料，参与版本迭代，搭建整理 GitHub 仓库，完善 PPT"
+    },
+    {
+      "name": "李子旭",
+      "role": "项目介绍 PPT、产品介绍内容制作"
+    },
+    {
+      "name": "高翔宇",
+      "role": "协助收集 PPT 材料、整理素材"
+    },
+    {
+      "name": "钟天琪",
+      "role": "参与 PPT 和网页制作"
+    }
+  ],
+  "level": "undergrad",
+  "type": "html",
+  "repo": "https://github.com/xiangxiangqi/gaoshu-cuoti-loop",
+  "date": "2026-12-29",
+  "summary": "面向学生的高数错题闭环助手，支持错题录入、筛选、练习和回顾，数据保存在本地。",
+  "consent": true
+}
