@@ -1,0 +1,13 @@
+{
+  "assignment": "dsh",
+  "title": "MemoSphere：4D 旅行场景工作台",
+  "authors": ["杨成颖"],
+  "level": "grad",
+  "type": "html",
+  "repo": "https://github.com/Author1105/memosphere",
+  "date": "2026-12-30",
+  "summary": "把地点、时间、光线与记忆放进 DSH 侧边栏的 4D 旅行场景工作台。",
+  "tags": ["DeepSeek Harness", "MemoSphere", "旅行场景", "DSH 插件"],
+  "consent": true,
+  "entry": "index.html"
+}
