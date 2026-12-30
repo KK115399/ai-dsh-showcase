@@ -1,0 +1,45 @@
+{
+  "assignment": "creative",
+  "title": "Foodmate",
+  "members": [
+    {
+      "name": "陈子涵",
+      "role": "负责统筹规划、运行逻辑搭建、技术优化"
+    },
+    {
+      "name": "唐颖",
+      "role": "负责前端设计、汇报需求与创意部分"
+    },
+    {
+      "name": "李丽欣",
+      "role": "负责论文资料查找、PPT制作"
+    },
+    {
+      "name": "林欣德",
+      "role": "负责基础食谱整合、宣传网页制作、产品操作展示"
+    }
+  ],
+  "level": "undergrad",
+  "type": "html",
+  "thumbnail": "cover.jpg",
+  "repo": "https://github.com/2233258/Today-Eat",
+  "date": "2026-12-30",
+  "summary": "Foodmate 是懂你的暖心饮食助手：按体质、慢病与节气，依托权威知识库推荐食谱，支持 AI 答疑与饮食记录复盘。",
+  "consent": true,
+  "tags": [
+    "AI 饮食助手",
+    "食谱推荐",
+    "健康管理",
+    "校园生活"
+  ],
+  "links": [
+    {
+      "label": "在线体验",
+      "url": "http://121.40.244.132:8765"
+    },
+    {
+      "label": "宣传网页",
+      "url": "http://121.40.244.132:8765/promo"
+    }
+  ]
+}
