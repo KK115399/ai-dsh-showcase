@@ -1,0 +1,25 @@
+{
+  "assignment": "creative",
+  "title": "顺路搭把手：校园互助运力操作系统",
+  "members": [
+    {
+      "name": "高友银",
+      "role": "组长：产品整体建构、界面美化、细节补充、优化跟进、产品汇报"
+    },
+    {
+      "name": "黄睿宸",
+      "role": "方案提出、界面美化、产品汇报"
+    },
+    {
+      "name": "范心蕾",
+      "role": "参与需求讨论"
+    }
+  ],
+  "level": "undergrad",
+  "type": "html",
+  "repo": "https://github.com/yy-77-7/shunlu-dabashou",
+  "date": "2026-12-30",
+  "summary": "把校园顺路帮带与共享推车组织成可匹配、可履约、可治理的互助运力系统。",
+  "consent": true,
+  "thumbnail": "cover.jpg"
+}
