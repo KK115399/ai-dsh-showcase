@@ -1,0 +1,13 @@
+{
+  "assignment": "dsh",
+  "level": "undergrad",
+  "type": "html",
+  "title": "术语手记与截图工作台",
+  "authors": [
+    "叶芯言"
+  ],
+  "repo": "https://github.com/yexinyan2008-rgb/my-dsh-workbench",
+  "date": "2026-12-30",
+  "summary": "用创造模式自制术语手记，并用截图工作台打通跨窗口截图，把重复操作交给 AI。",
+  "consent": true
+}
