@@ -1,0 +1,13 @@
+{
+  "assignment": "dsh",
+  "level": "undergrad",
+  "type": "html",
+  "title": "墨笺 StudyCards｜让笔记反过来问你",
+  "authors": ["郭致链"],
+  "repo": "https://github.com/Zl-moment-222/dsh-studycards",
+  "date": "2026-12-30",
+  "summary": "把结构化 Markdown 笔记生成可离线自测的翻面抽认卡，并接入 DSH 工具。",
+  "consent": true,
+  "tags": ["DSH 插件", "学习工具", "抽认卡", "Markdown"],
+  "thumbnail": "assets/cover.webp"
+}
