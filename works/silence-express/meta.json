@@ -1,0 +1,12 @@
+{
+  "assignment": "dsh",
+  "level": "undergrad",
+  "type": "html",
+  "title": "沉默表达整理器",
+  "authors": ["高友银"],
+  "repo": "https://github.com/yy-77-7/dsh-silence-express",
+  "date": "2026-12-31",
+  "summary": "把没说出口的话整理成简短、准确、有分寸的表达。",
+  "thumbnail": "thumbnail.webp",
+  "consent": true
+}
